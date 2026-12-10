@@ -1,3 +1,11 @@
+## Minecraft 26.4 — 1.0.1+26.4
+
+Updates the Fabric toolchain and compatibility target for Minecraft 26.4.
+
+Requires Java 25, Fabric Loader 0.20.1+, and Fabric API 0.169.3+26.4 for Minecraft 26.4.
+
+[Download the 26.4 JAR](releases/servermodguard-1.0.1+26.4.jar?raw=true).
+
 # Server Mod Guard
 
 Серверный мод для Minecraft 26.3, Fabric Loader 0.19.5 и Fabric API. Сообщение об обновлении клиента переведено на 15 языков. Мод читает язык игрока при подключении.
