@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "servermodguard",
-  "version": "1.0.1+26.4",
+  "version": "1.0.2+26.4",
   "name": "Server Mod Guard",
   "description": "Server-side Fabric channel checks and verified JAR updates.",
   "authors": [
@@ -27,5 +27,6 @@
     "java": ">=25",
     "fabric-networking-api-v1": "*",
     "fabric-lifecycle-events-v1": "*"
-  }
+  },
+  "icon": "assets/servermodguard/icon.png"
 }

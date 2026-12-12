@@ -3,7 +3,7 @@ plugins {
 }
 
 group = 'io.github.jemyz3653'
-version = '1.0.1+26.4'
+version = '1.0.2+26.4'
 
 dependencies {
     minecraft 'com.mojang:minecraft:26.4'

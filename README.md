@@ -1,10 +1,10 @@
-## Minecraft 26.4 — 1.0.1+26.4
+## Minecraft 26.4 — 1.0.2+26.4
 
 Updates the Fabric toolchain and compatibility target for Minecraft 26.4.
 
 Requires Java 25, Fabric Loader 0.20.1+, and Fabric API 0.169.3+26.4 for Minecraft 26.4.
 
-[Download the 26.4 JAR](releases/servermodguard-1.0.1+26.4.jar?raw=true).
+[Download the 26.4 JAR](releases/servermodguard-1.0.2+26.4.jar?raw=true).
 
 # Server Mod Guard
 
